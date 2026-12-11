@@ -10,8 +10,8 @@ Aplicación que muestra testimonios de clientes de uno en uno. Se puede navegar 
 
 | Integrante | Roles durante la práctica |
 |------------|---------------------------|
-| Alexis Acosta Álvarez | Conductor / observador (se alternaron en cada avance) |
-| `<nombre de tu pareja>` | Conductor / observador (se alternaron en cada avance) |
+| Alexis Acosta Álvarez | Conductor / observador |
+| Alexis Acosta Alvarez | Conductor / observador |
 
 Revisión por otra pareja: `<nombres de la pareja revisora>`
 
