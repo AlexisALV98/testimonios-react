@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 90" role="img" aria-label="Silueta genérica">
+  <rect width="90" height="90" fill="#dbe6ef"/>
+  <circle cx="45" cy="34" r="16" fill="#8aa3b8"/>
+  <path d="M15 82c3-17 15-26 30-26s27 9 30 26z" fill="#8aa3b8"/>
+</svg>
